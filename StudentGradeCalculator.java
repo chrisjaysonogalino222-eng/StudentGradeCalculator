@@ -1,5 +1,7 @@
 import java.util.Scanner;
 
+import javax.swing.UIDefaults.ActiveValue;
+
 class StudentGradeCalculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -29,6 +31,14 @@ class StudentGradeCalculator {
         System.out.println("Science: " + sciGrade);
         System.out.println("Programming: " + progGrade);
 
+        int allSub = mathGrade + sciGrade + progGrade;
+        double ave = allSub / 3;
+        System.out.println(ave);
+        if (ave >= 75) {
+            System.out.println("PASSED");
+        } else {
+            System.out.println("FAILED");
+        }
     }
 
 }
